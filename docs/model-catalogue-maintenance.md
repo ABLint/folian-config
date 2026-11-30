@@ -4,10 +4,17 @@
 
 `/v1/models` distributes a curated Folian catalogue. Desktop checks at startup and then
 on a 24-hour interval; its manual refresh forces a request and retains the previous valid
-catalogue when a request fails. Studio fetches on page load and on manual refresh. It does
-not run a daily timer. Neither client discovers new models directly from provider APIs.
+catalogue when a request fails. The updated Studio client also checks at page load,
+manual refresh, reconnect and after 24 hours, including when a background tab becomes visible. Neither client discovers new models directly from provider APIs.
 
-There is no scheduled provider model monitor in this repository. `npm run audit:models`
+The AI model catalogue audit workflow runs at 04:23 UTC and can also be dispatched manually.
+Set repository Actions secrets `FOLIAN_AUDIT_OPENAI_API_KEY` and
+`FOLIAN_AUDIT_ANTHROPIC_API_KEY` to give it Models API access. The workflow writes an
+account-scoped report with missing and newly listed IDs to the run summary. Missing IDs
+need lifecycle review. New IDs need capability and adapter review before publication.
+Missing credentials are reported as incomplete.
+
+`npm run audit:models`
 can check exact catalogue IDs against the configured OpenAI and Anthropic Models APIs
 when the respective API keys are supplied. `npm test` runs the offline schema audit and
 does not verify provider availability. Gemini, OpenRouter, and OpenAI-compatible request
@@ -44,3 +51,6 @@ checked against an authenticated account or live Folian workflows. Do not descri
 live-tested. Before enabling another provider in this shared catalogue, add its provider
 metadata and API-discovery checks, verify adapter compatibility, and confirm the target
 Desktop release understands that provider.
+
+For rollback, restore the previous document contents in a new commit and publish them
+with a higher configuration version so clients that reject downgrades can recover.

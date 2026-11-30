@@ -82,7 +82,8 @@ Clients should send `If-None-Match` and reuse their local cache when the platfor
 The model catalogue uses a faster publication policy than slower-moving configuration:
 
 ```http
-Cache-Control: public, max-age=300, s-maxage=300, stale-while-revalidate=86400
+Cache-Control: public, no-cache, must-revalidate
+Vercel-CDN-Cache-Control: no-store
 ```
 
 This keeps model updates responsive while preserving ETag-based revalidation. Manual client refresh should bypass the local client cache, send `If-None-Match` when an ETag is known, and replace the local catalogue only when the service returns validated new data.
@@ -157,8 +158,8 @@ Routine provider API checks can use:
 - `OPENROUTER_API_KEY` or `FOLIAN_AUDIT_OPENROUTER=1`
 
 Catalogue distribution and model maintenance are separate processes. Desktop and Studio
-download this centrally maintained document; they do not discover provider models. There
-is currently no scheduled provider-monitoring job. See
+download this centrally maintained document. The daily GitHub Actions audit compares
+provider listings when repository credentials are available. See
 [`docs/model-catalogue-maintenance.md`](docs/model-catalogue-maintenance.md) for the
 manual review and validation procedure, including providers implemented behind non-Beta
 or custom-connection paths.

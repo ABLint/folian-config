@@ -1,0 +1,31 @@
+name: AI model catalogue audit
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  provider-listings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Compare provider listings with the catalogue
+        env:
+          OPENAI_API_KEY: ${{ secrets.FOLIAN_AUDIT_OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.FOLIAN_AUDIT_ANTHROPIC_API_KEY }}
+        run: |
+          set -o pipefail
+          {
+            printf '## Folian model catalogue audit\n\n'
+            printf 'Listings reflect this account. Missing IDs require lifecycle review. New IDs require documentation and adapter checks.\n\n'
+            printf '\x60\x60\x60text\n'
+            npm run audit:models
+            printf '\x60\x60\x60\n'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
