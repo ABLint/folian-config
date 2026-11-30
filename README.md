@@ -156,6 +156,13 @@ Routine provider API checks can use:
 - `GEMINI_API_KEY` or `GOOGLE_API_KEY`
 - `OPENROUTER_API_KEY` or `FOLIAN_AUDIT_OPENROUTER=1`
 
+Catalogue distribution and model maintenance are separate processes. Desktop and Studio
+download this centrally maintained document; they do not discover provider models. There
+is currently no scheduled provider-monitoring job. See
+[`docs/model-catalogue-maintenance.md`](docs/model-catalogue-maintenance.md) for the
+manual review and validation procedure, including providers implemented behind non-Beta
+or custom-connection paths.
+
 Secrets are used only for the audit process and are not required for Vercel runtime.
 
 ## Deployment

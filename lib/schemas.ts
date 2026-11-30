@@ -35,6 +35,7 @@ export const modelCapabilitiesSchema = z.object({
 	reasoning: z.boolean(),
 	toolCalling: z.boolean(),
 	jsonMode: z.boolean(),
+	structuredOutput: z.boolean().optional(),
 	promptCaching: z.boolean(),
 	contextWindow: z.number().int().positive(),
 	maxOutputTokens: z.number().int().positive(),

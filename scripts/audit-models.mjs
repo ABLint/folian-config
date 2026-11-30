@@ -128,6 +128,8 @@ function auditLocalCatalogue() {
 	}
 
 	const responseHelper = readFileSync(join(root, 'lib/config-response.ts'), 'utf8');
+	const schemas = readFileSync(join(root, 'lib/schemas.ts'), 'utf8');
+	assert.match(schemas, /structuredOutput:\s*z\.boolean\(\)\.optional\(\)/, 'model schema preserves optional structured-output capability metadata');
 	assert.match(responseHelper, /ETag/, 'response helper sets ETag');
 	assert.match(responseHelper, /Access-Control-Allow-Origin/, 'response helper sets CORS');
 	assert.match(responseHelper, /status:\s*503/, 'invalid configuration returns safe 503');
