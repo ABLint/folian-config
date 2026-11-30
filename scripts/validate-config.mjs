@@ -176,7 +176,12 @@ assert.match(responseHelper, /s-maxage=300, stale-while-revalidate=86400/);
 for (const endpoint of ['models', 'providers', 'releases', 'features', 'release-notes', 'capabilities']) {
 	const route = readFileSync(join(root, 'app/v1', endpoint, 'route.ts'), 'utf8');
 	assert.match(route, /serveConfigDocument/, `${endpoint} route uses validated response helper`);
-	assert.match(route, /force-static/, `${endpoint} route is static`);
+	if (endpoint === 'models') {
+		assert.match(route, /force-dynamic/, 'model validator must inspect each request');
+		assert.match(route, /Access-Control-Allow-Headers.*Cache-Control/);
+	} else {
+		assert.match(route, /force-static/, `${endpoint} route is static`);
+	}
 }
 
 const releasesRoute = readFileSync(join(root, 'app/v1/releases/route.ts'), 'utf8');

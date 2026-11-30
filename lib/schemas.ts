@@ -82,7 +82,23 @@ export const providerSchema = z.object({
 	models: z.array(modelSchema).default([]),
 });
 
+const imageModelSchema = z.object({
+	provider: z.literal('openai'),
+	id: z.string().regex(/^[a-z0-9][a-z0-9.-]{0,159}$/),
+	displayName: z.string().min(1).max(180),
+	status: z.enum(['available', 'retired']),
+	recommended: z.boolean(),
+	replacementModelId: z.string().optional(),
+	generation: z.boolean(),
+	editing: z.boolean(),
+	sizes: z.array(z.string()),
+	qualities: z.array(z.string()),
+	formats: z.array(z.string()),
+	endpoint: z.literal('images'),
+});
+
 export const modelsDocumentSchema = configurationEnvelopeSchema.extend({
+	imageModels: z.array(imageModelSchema).optional(),
 	providers: z.array(providerSchema),
 });
 

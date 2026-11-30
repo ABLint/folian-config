@@ -1,8 +1,82 @@
 {
-  "configurationVersion": 10,
-  "publishedAt": "2026-11-30T12:50:10.000Z",
+  "configurationVersion": 11,
+  "publishedAt": "2026-11-30T15:37:15.547Z",
   "schemaVersion": "2026-11-30.models.beta.v4",
   "minimumDesktopVersion": "0.1.0-beta.10",
+  "imageModels": [
+    {
+      "provider": "openai",
+      "status": "available",
+      "generation": true,
+      "editing": true,
+      "sizes": [
+        "1024x1024",
+        "1536x1024",
+        "1024x1536"
+      ],
+      "qualities": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "formats": [
+        "png",
+        "jpeg",
+        "webp",
+        "svg",
+        "gif"
+      ],
+      "endpoint": "images",
+      "id": "gpt-image-2.6-flare",
+      "displayName": "GPT Image 2.6 Flare",
+      "recommended": true
+    },
+    {
+      "provider": "openai",
+      "status": "available",
+      "generation": true,
+      "editing": true,
+      "sizes": [
+        "1024x1024",
+        "1536x1024",
+        "1024x1536"
+      ],
+      "qualities": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "formats": [
+        "png",
+        "jpeg",
+        "webp",
+        "svg",
+        "gif"
+      ],
+      "endpoint": "images",
+      "id": "gpt-image-2.6-sunburst",
+      "displayName": "GPT Image 2.6 Sunburst",
+      "recommended": false
+    },
+    {
+      "provider": "openai",
+      "id": "gpt-image-1",
+      "displayName": "GPT Image 1",
+      "status": "retired",
+      "recommended": false,
+      "replacementModelId": "gpt-image-2.6-flare",
+      "generation": false,
+      "editing": false,
+      "sizes": [],
+      "qualities": [],
+      "formats": [],
+      "endpoint": "images"
+    }
+  ],
   "providers": [
     {
       "id": "anthropic",
@@ -76,7 +150,7 @@
             "jsonMode": false,
             "structuredOutput": true,
             "promptCaching": true,
-            "temperature": true,
+            "temperature": false,
             "mcpCompatible": false,
             "contextWindow": 1000000,
             "maxOutputTokens": 128000

@@ -133,7 +133,7 @@ function auditLocalCatalogue() {
 	assert.match(responseHelper, /ETag/, 'response helper sets ETag');
 	assert.match(responseHelper, /Access-Control-Allow-Origin/, 'response helper sets CORS');
 	assert.match(responseHelper, /status:\s*503/, 'invalid configuration returns safe 503');
-	assert.match(responseHelper, /public, max-age=300, s-maxage=300, stale-while-revalidate=86400/, 'model catalogue cache policy supports fast publication');
+	assert.match(responseHelper, /public, no-cache, must-revalidate/, 'model catalogue cache policy supports fast publication');
 	const modelsRoute = readFileSync(join(root, 'app/v1/models/route.ts'), 'utf8');
 	assert.match(modelsRoute, /modelCatalogCacheControl/, 'models route uses model catalogue cache policy');
 	return { models, providerCount: models.providers.length };
@@ -308,6 +308,8 @@ async function auditProviderApi(modelDocument) {
 	for (const provider of providers) {
 		const credential = providerCredential(provider.id);
 		const publishedModels = provider.models.filter((model) => !model.deprecated && model.compatibilityStatus === 'supported');
+		const imageModels = (modelDocument.imageModels ?? [])
+			.filter((model) => model.provider === provider.id && model.status === 'available');
 		const auditModels = provider.id === 'anthropic'
 			? [
 				...publishedModels,
@@ -315,7 +317,7 @@ async function auditProviderApi(modelDocument) {
 					.filter((candidate) => !publishedModels.some((model) => model.id === candidate))
 					.map((id) => ({ id, candidate: true })),
 			]
-			: publishedModels;
+			: [...publishedModels, ...imageModels];
 		if (offline) {
 			rows.push({ provider: provider.id, status: 'documentation_only', detail: 'Offline audit requested. No provider network calls were made.', models: [] });
 			continue;
@@ -374,7 +376,15 @@ for (const provider of models.providers) {
 console.log('Provider API checks:');
 for (const row of apiRows) {
 	console.log(`- ${row.provider}: ${row.status} (${row.detail})`);
-	if (row.availableModelIds) console.log(`  - account models: ${row.availableModelIds.join(', ')}`);
+	if (row.availableModelIds) {
+		const provider = models.providers.find((entry) => entry.id === row.provider);
+		const knownIds = new Set([
+			...provider.models.map((model) => model.id),
+			...(models.imageModels ?? []).filter((model) => model.provider === row.provider).map((model) => model.id),
+		]);
+		const newIds = row.availableModelIds.filter((id) => !knownIds.has(id));
+		console.log(`  - unlisted account model IDs, review capabilities and adapter fit: ${newIds.join(', ') || 'none'}`);
+	}
 	for (const model of row.models ?? []) console.log(`  - ${model.model}: ${model.status} (${model.detail ?? 'No live verification was performed.'})`);
 }
 if (!verificationComplete) {
