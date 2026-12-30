@@ -1,6 +1,6 @@
 {
-  "configurationVersion": 11,
-  "publishedAt": "2026-11-30T15:37:15.547Z",
+  "configurationVersion": 12,
+  "publishedAt": "2026-12-30T21:05:44.006Z",
   "schemaVersion": "2026-11-30.models.beta.v4",
   "minimumDesktopVersion": "0.1.0-beta.10",
   "imageModels": [
@@ -120,14 +120,14 @@
           }
         },
         {
-          "id": "claude-sonnet-5-5",
+          "id": "claude-sonnet-5-6",
           "provider": "anthropic",
-          "displayName": "Claude Sonnet 5.5",
+          "displayName": "Claude Sonnet 5.6",
           "recommended": true,
           "deprecated": false,
           "lifecycleStatus": "stable",
           "providerDocumentationUrl": "https://platform.claude.com/docs/en/models/overview",
-          "lastVerifiedAt": "2026-11-30T12:42:56.000Z",
+          "lastVerifiedAt": "2026-12-30T21:05:44.006Z",
           "verificationStatus": "documentation_only",
           "minimumFolianVersion": "0.1.0-beta.10",
           "compatibilityStatus": "supported",
@@ -157,14 +157,14 @@
           }
         },
         {
-          "id": "claude-opus-5-5",
+          "id": "claude-opus-5-6",
           "provider": "anthropic",
-          "displayName": "Claude Opus 5.5",
+          "displayName": "Claude Opus 5.6",
           "recommended": false,
           "deprecated": false,
           "lifecycleStatus": "stable",
           "providerDocumentationUrl": "https://platform.claude.com/docs/en/models/overview",
-          "lastVerifiedAt": "2026-11-30T12:42:56.000Z",
+          "lastVerifiedAt": "2026-12-30T21:05:44.006Z",
           "verificationStatus": "documentation_only",
           "minimumFolianVersion": "0.1.0-beta.10",
           "compatibilityStatus": "supported",
@@ -186,7 +186,7 @@
             "jsonMode": false,
             "structuredOutput": true,
             "promptCaching": true,
-            "temperature": true,
+            "temperature": false,
             "mcpCompatible": false,
             "contextWindow": 1000000,
             "maxOutputTokens": 128000
@@ -226,186 +226,6 @@
             "mcpCompatible": false,
             "contextWindow": 1000000,
             "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "claude-fable-5",
-          "provider": "anthropic",
-          "displayName": "Claude Fable 5",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://platform.claude.com/docs/en/about-claude/models/overview",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "high_quality_reasoning"
-          ],
-          "tags": [
-            "large_context",
-            "high_quality_reasoning",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": false,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": false,
-            "contextWindow": 1000000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "claude-opus-5",
-          "provider": "anthropic",
-          "displayName": "Claude Opus 5",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://platform.claude.com/docs/en/about-claude/models/overview",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "high_quality_reasoning"
-          ],
-          "tags": [
-            "large_context",
-            "high_quality_reasoning",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": false,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": false,
-            "contextWindow": 1000000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "claude-sonnet-5",
-          "provider": "anthropic",
-          "displayName": "Claude Sonnet 5",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://platform.claude.com/docs/en/about-claude/models/overview",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "structured_extraction"
-          ],
-          "tags": [
-            "large_context",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": false,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": false,
-            "contextWindow": 1000000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "claude-haiku-4-5",
-          "provider": "anthropic",
-          "displayName": "Claude Haiku 4.5",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://platform.claude.com/docs/en/about-claude/models/overview",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "low_cost_drafting",
-            "structured_extraction"
-          ],
-          "tags": [
-            "fast",
-            "low_cost_drafting",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": false,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": false,
-            "contextWindow": 200000,
-            "maxOutputTokens": 64000
-          }
-        },
-        {
-          "id": "claude-sonnet-4-5",
-          "provider": "anthropic",
-          "displayName": "Claude Sonnet 4.5",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://platform.claude.com/docs/en/about-claude/models/overview",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "structured_extraction"
-          ],
-          "tags": [
-            "beta_candidate",
-            "older_supported",
-            "structured_output_friendly"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": false,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": false,
-            "contextWindow": 200000,
-            "maxOutputTokens": 64000
           }
         }
       ]
@@ -490,14 +310,14 @@
           }
         },
         {
-          "id": "gpt-6.2-astra",
+          "id": "gpt-6.3-astra",
           "provider": "openai",
-          "displayName": "GPT-6.2 Astra",
+          "displayName": "GPT-6.3 Astra",
           "recommended": false,
           "deprecated": false,
           "lifecycleStatus": "stable",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models",
-          "lastVerifiedAt": "2026-11-30T12:42:56.000Z",
+          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "lastVerifiedAt": "2026-12-30T21:05:44.006Z",
           "verificationStatus": "documentation_only",
           "minimumFolianVersion": "0.1.0-beta.10",
           "compatibilityStatus": "supported",
@@ -511,78 +331,6 @@
             "large_context",
             "high_quality_reasoning",
             "structured_output_friendly"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": false,
-            "mcpCompatible": true,
-            "contextWindow": 1050000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-6-astra",
-          "provider": "openai",
-          "displayName": "GPT-6 Astra",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-6-astra",
-          "lastVerifiedAt": "2026-09-25T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "structured_extraction"
-          ],
-          "tags": [
-            "large_context",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": false,
-            "mcpCompatible": true,
-            "contextWindow": 1050000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-6-sol",
-          "provider": "openai",
-          "displayName": "GPT-6 Sol",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-6-sol",
-          "lastVerifiedAt": "2026-09-25T00:00:00.000Z",
-          "verificationStatus": "verified",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "structured_extraction"
-          ],
-          "tags": [
-            "large_context",
-            "structured_output_friendly",
-            "older_supported"
           ],
           "capabilities": {
             "streaming": true,
@@ -632,370 +380,6 @@
             "mcpCompatible": true,
             "contextWindow": 1050000,
             "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-5.6-sol",
-          "provider": "openai",
-          "displayName": "GPT-5.6 Sol",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "structured_extraction"
-          ],
-          "tags": [
-            "large_context",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 1050000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-5.6-terra",
-          "provider": "openai",
-          "displayName": "GPT-5.6 Terra",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "structured_extraction"
-          ],
-          "tags": [
-            "large_context",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 1050000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-5.6-luna",
-          "provider": "openai",
-          "displayName": "GPT-5.6 Luna",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "low_cost_drafting",
-            "structured_extraction"
-          ],
-          "tags": [
-            "fast",
-            "low_cost_drafting",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 1050000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-5.5",
-          "provider": "openai",
-          "displayName": "GPT-5.5",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-5.5",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "structured_extraction"
-          ],
-          "tags": [
-            "large_context",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 1050000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-5.4",
-          "provider": "openai",
-          "displayName": "GPT-5.4",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-5.4",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "manuscript_analysis",
-            "structured_extraction"
-          ],
-          "tags": [
-            "large_context",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 1050000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-5.4-mini",
-          "provider": "openai",
-          "displayName": "GPT-5.4 mini",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "low_cost_drafting",
-            "structured_extraction"
-          ],
-          "tags": [
-            "fast",
-            "low_cost_drafting",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 400000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-5.4-nano",
-          "provider": "openai",
-          "displayName": "GPT-5.4 nano",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-nano",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "low_cost_drafting",
-            "structured_extraction"
-          ],
-          "tags": [
-            "fast",
-            "low_cost_drafting",
-            "structured_output_friendly",
-            "older_supported"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": true,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 400000,
-            "maxOutputTokens": 128000
-          }
-        },
-        {
-          "id": "gpt-4.1",
-          "provider": "openai",
-          "displayName": "GPT-4.1",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "releasedAt": "2025-04-14",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-4.1",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "long_form_writing",
-            "structured_extraction"
-          ],
-          "tags": [
-            "beta_candidate",
-            "older_supported",
-            "structured_output_friendly"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": false,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 1047576,
-            "maxOutputTokens": 32768
-          }
-        },
-        {
-          "id": "gpt-4.1-mini",
-          "provider": "openai",
-          "displayName": "GPT-4.1 mini",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "releasedAt": "2025-04-14",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-4.1-mini",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "low_cost_drafting",
-            "structured_extraction"
-          ],
-          "tags": [
-            "beta_candidate",
-            "older_supported",
-            "fast",
-            "low_cost_drafting",
-            "structured_output_friendly"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": false,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 1047576,
-            "maxOutputTokens": 32768
-          }
-        },
-        {
-          "id": "gpt-4.1-nano",
-          "provider": "openai",
-          "displayName": "GPT-4.1 nano",
-          "recommended": false,
-          "deprecated": false,
-          "lifecycleStatus": "legacy_supported",
-          "releasedAt": "2025-04-14",
-          "providerDocumentationUrl": "https://developers.openai.com/api/docs/models/gpt-4.1-nano",
-          "lastVerifiedAt": "2026-08-04T00:00:00.000Z",
-          "verificationStatus": "documentation_only",
-          "minimumFolianVersion": "0.1.0-beta.10",
-          "compatibilityStatus": "supported",
-          "recommendedFor": [
-            "low_cost_drafting",
-            "structured_extraction"
-          ],
-          "tags": [
-            "beta_candidate",
-            "older_supported",
-            "fast",
-            "low_cost_drafting",
-            "structured_output_friendly"
-          ],
-          "capabilities": {
-            "streaming": true,
-            "vision": true,
-            "reasoning": false,
-            "toolCalling": true,
-            "jsonMode": true,
-            "structuredOutput": true,
-            "promptCaching": true,
-            "temperature": true,
-            "mcpCompatible": true,
-            "contextWindow": 1047576,
-            "maxOutputTokens": 32768
           }
         }
       ]
