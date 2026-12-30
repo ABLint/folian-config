@@ -1,8 +1,20 @@
 {
-  "configurationVersion": 13,
-  "publishedAt": "2026-11-25T12:47:06.922Z",
-  "schemaVersion": "2026-11-25.v13",
+  "configurationVersion": 14,
+  "publishedAt": "2026-12-30T18:03:02.174Z",
+  "schemaVersion": "2026-12-30.v14",
   "notes": [
+    {
+      "version": "0.1.0-beta.18",
+      "publishedAt": "2026-12-30T18:03:02.174Z",
+      "channel": "beta",
+      "title": "Folian Desktop Beta 18",
+      "items": [
+        "Review continuity findings from a connected AI assistant. Each finding links a Folian scene to Research source references and stays in the proposal inbox until you approve it.",
+        "Open an approved finding in the editorial queue, follow its scene and Research links, and record your resolution or dismiss it. Folian calls out changed or unavailable cited Folian records for another review.",
+        "Let a compatible MCP host read saved Research citations and cite them in proposals for working Canon and other supported Story Bible fields.",
+        "See which model catalogue Folian is using and when it last refreshed. Folian retains the last valid catalogue when a refresh fails and uses current request profiles for supported models."
+      ]
+    },
     {
       "version": "0.1.0-beta.17",
       "publishedAt": "2026-11-25T12:47:06.922Z",
