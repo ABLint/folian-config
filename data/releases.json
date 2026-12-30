@@ -1,7 +1,7 @@
 {
-  "configurationVersion": 16,
-  "publishedAt": "2026-12-30T18:03:02.174Z",
-  "schemaVersion": "2026-12-30.v16",
+  "configurationVersion": 17,
+  "publishedAt": "2026-12-30T21:28:10.156Z",
+  "schemaVersion": "2026-12-30.v17",
   "desktop": {
     "stable": {
       "status": "inactive",
@@ -14,17 +14,17 @@
     },
     "beta": {
       "status": "active",
-      "version": "0.1.0-beta.18",
+      "version": "0.1.0-beta.19",
       "channel": "beta",
       "minimumVersion": "0.1.0-beta.2",
-      "publishedAt": "2026-12-30T18:03:02.174Z",
+      "publishedAt": "2026-12-30T21:28:10.156Z",
       "mandatory": false,
       "architecture": "arm64",
       "minimumMacOSVersion": "12.0",
-      "dmgUrl": "https://github.com/ABLint/folian-config/releases/download/v0.1.0-beta.18/Folian-0.1.0-beta.18-arm64.dmg",
-      "releaseNotesUrl": "https://github.com/ABLint/folian-config/releases/download/v0.1.0-beta.18/0.1.0-beta.18.md",
-      "sha256": "8377d899635e3a35acafa1ffc78236345cb0cd4377dca050b7cce865528cd906",
-      "fileSize": 240044819,
+      "dmgUrl": "https://github.com/ABLint/folian-config/releases/download/v0.1.0-beta.19/Folian-0.1.0-beta.19-arm64.dmg",
+      "releaseNotesUrl": "https://github.com/ABLint/folian-config/releases/download/v0.1.0-beta.19/0.1.0-beta.19.md",
+      "sha256": "9e3bb6524a8171e9a6c7ace1cdc45be5fa2dca51b1db37c91169913926b35b7c",
+      "fileSize": 239966953,
       "manifestUrl": "https://config.folian.app/v1/releases",
       "nativeFeedUrl": "https://config.folian.app/desktop/beta/darwin-arm64.json"
     }

@@ -1,6 +1,6 @@
 {
-  "url": "https://github.com/ABLint/folian-config/releases/download/v0.1.0-beta.18/Folian-0.1.0-beta.18-macos-arm64.zip",
-  "name": "0.1.0-beta.18",
-  "notes": "# Folian Desktop Beta 18\n\n- Review continuity findings from a connected AI assistant. Each finding links a Folian scene to Research source references and stays in the proposal inbox until you approve it.\n- Open an approved finding in the editorial queue, follow its scene and Research links, and record your resolution or dismiss it. Folian calls out changed or unavailable cited Folian records for another review.\n- Let a compatible MCP host read saved Research citations and cite them in proposals for working Canon and other supported Story Bible fields.\n- See which model catalogue Folian is using and when it last refreshed. Folian retains the last valid catalogue when a refresh fails and uses current request profiles for supported models.\n\nAn external library remains under your control. Its host retrieves documents separately. Folian’s proposed changes are scoped to the Folian project and reviewed by the writer. Direct file and provider connections remain on the roadmap.",
-  "pub_date": "2026-12-30T18:03:02.174Z"
+  "url": "https://github.com/ABLint/folian-config/releases/download/v0.1.0-beta.19/Folian-0.1.0-beta.19-macos-arm64.zip",
+  "name": "0.1.0-beta.19",
+  "notes": "# Folian Desktop Beta 19\n\n- Link an existing Markdown folder from a project's Research tab. Search its current files and reveal the original in Finder.\n- Keep downloaded updates ready to install when you check for updates again.\n- Refresh the OpenAI and Anthropic model choices. If your saved model has retired, choose a current model in AI settings.\n- In AI settings, test a self-hosted OpenAI-compatible model and send it text you enter in the self-hosted model panel.",
+  "pub_date": "2026-12-30T21:28:10.156Z"
 }

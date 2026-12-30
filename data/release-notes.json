@@ -1,8 +1,20 @@
 {
-  "configurationVersion": 14,
-  "publishedAt": "2026-12-30T18:03:02.174Z",
-  "schemaVersion": "2026-12-30.v14",
+  "configurationVersion": 15,
+  "publishedAt": "2026-12-30T21:28:10.156Z",
+  "schemaVersion": "2026-12-30.v15",
   "notes": [
+    {
+      "version": "0.1.0-beta.19",
+      "publishedAt": "2026-12-30T21:28:10.156Z",
+      "channel": "beta",
+      "title": "Folian Desktop Beta 19",
+      "items": [
+        "Link an existing Markdown folder from a project's Research tab. Search its current files and reveal the original in Finder.",
+        "Keep downloaded updates ready to install when you check for updates again.",
+        "Refresh the OpenAI and Anthropic model choices. If your saved model has retired, choose a current model in AI settings.",
+        "In AI settings, test a self-hosted OpenAI-compatible model and send it text you enter in the self-hosted model panel."
+      ]
+    },
     {
       "version": "0.1.0-beta.18",
       "publishedAt": "2026-12-30T18:03:02.174Z",
